@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "395916556500",
+    "project_id": "fir-project-2025-1",
+    "storage_bucket": "fir-project-2025-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:395916556500:android:5b2d958edd83861278a341",
+        "android_client_info": {
+          "package_name": "com.example.a24112025_geo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEDdBgZ8Fa89joITF17PT_PLxED1DisMs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
